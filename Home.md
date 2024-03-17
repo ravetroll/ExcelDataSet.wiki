@@ -6,8 +6,11 @@ To most quickly get an idea of what this is all about and how it can be used, yo
 
 Usage Documentation
 [cDataSet]     contains cDataTables
+
 [cDataTable]   contains cRecords
+
 [cRecord]      contains cFields
+
 [cField]       contains the data
 
 [cDataFactory]  functionality to transfer data to/from a cDataTable and Excel
