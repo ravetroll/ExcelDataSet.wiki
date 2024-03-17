@@ -1,4 +1,4 @@
-The **cDataSet** object contains the [cDataTable] objects.
+The **cDataSet** object contains the [[cDataTable]] objects.
 
 Each cDataTable has a unique name and is stored in a public Dictionary Object called *DataTables*.  Each cDataTable is referenced by name
 
