@@ -10,11 +10,11 @@ There are 3 public string values in each cDataSet:
 Their purpose is for information only.
 
 
-Methods:
-[[cDataSet.AddDataTable]]
-[cDataSet.DeleteDataTable]
-[cDataSet.LoadXML]
-[cDataSet.SaveAsXML]
+Methods:  
+[[cDataSet.AddDataTable]]  
+[[cDataSet.DeleteDataTable]]  
+[[cDataSet.LoadXML]]  
+[[cDataSet.SaveAsXML]]  
 
-Propertys:
-[cDataSet.XML]   (read/write)
+Propertys:  
+[[cDataSet.XML]]   (read/write)  
