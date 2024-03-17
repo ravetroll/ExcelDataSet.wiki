@@ -14,12 +14,7 @@ Format of the XML is
 
 &lt;cDataTable&gt;
 
-&lt;TableName&gt;name&lt;/TableName&gt;
 
-        &lt;Records&gt;cRecords in here....&lt;/Records&gt;
-
-    &lt;/cDataTable&gt;
-    &lt;/cDataTable&gt;
 
 
 
