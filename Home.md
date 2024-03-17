@@ -7,15 +7,14 @@ To most quickly get an idea of what this is all about and how it can be used, yo
 Usage Documentation
 [[cDataSet]]     contains cDataTables
 
-[cDataTable]   contains cRecords
+[[cDataTable]]   contains cRecords
 
-[cRecord]      contains cFields
+[[cRecord]]      contains cFields
 
-[cField]       contains the data
+[[cField]]       contains the data
 
-[cDataFactory]  functionality to transfer data to/from a cDataTable and Excel
+[[cDataFactory]]  functionality to transfer data to/from a cDataTable and Excel
 
 There is a demonstration module *demo.bas* that utilises the various functions as it was intended.
 
-[[project_admins]]
-[[download_button]]
+
