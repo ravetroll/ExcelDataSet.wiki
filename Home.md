@@ -4,7 +4,7 @@ Crucially it is very easy to load Excel data into the ExcelDataSet tables via an
 
 To most quickly get an idea of what this is all about and how it can be used, you can download the cDataSet.xlsm file and run the Demo.  Have a look at the code in the Demo module to see how it calls the Dataset classes
 
-Usage Documentation
+Usage Documentation  
 [[cDataSet]]     contains cDataTables
 
 [[cDataTable]]   contains cRecords
